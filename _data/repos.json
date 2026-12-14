@@ -160,16 +160,6 @@
     "stargazers_count": 1478
   },
   {
-    "description": "A Python package that analyzes and classifies different kinds of referrer URLs (search, social, ...) :rocket:",
-    "fork": false,
-    "forks_count": 18,
-    "homepage": "",
-    "html_url": "https://github.com/Shopify/pyreferrer",
-    "language": "Python",
-    "name": "pyreferrer",
-    "stargazers_count": 45
-  },
-  {
     "description": ":alarm_clock: :fire: A TCP proxy to simulate network and system conditions for chaos and resiliency testing",
     "fork": false,
     "forks_count": 498,
@@ -178,16 +168,6 @@
     "language": "Go",
     "name": "toxiproxy",
     "stargazers_count": 11946
-  },
-  {
-    "description": "Hard fork of turbolinks, adding partial page replacement strategies, and utilities.",
-    "fork": false,
-    "forks_count": 27,
-    "homepage": "",
-    "html_url": "https://github.com/Shopify/turbograft",
-    "language": "JavaScript",
-    "name": "turbograft",
-    "stargazers_count": 214
   },
   {
     "description": ":monkey: Resiliency toolkit for Ruby for failing fast",
@@ -250,16 +230,6 @@
     "stargazers_count": 580
   },
   {
-    "description": "The JS Buy SDK is a lightweight library that allows you to build ecommerce into any website. It is based on Shopify's API and provides the ability to retrieve products and collections from your shop, add products to a cart, and checkout.",
-    "fork": false,
-    "forks_count": 269,
-    "homepage": "https://shopify.github.io/js-buy-sdk",
-    "html_url": "https://github.com/Shopify/js-buy-sdk",
-    "language": "JavaScript",
-    "name": "js-buy-sdk",
-    "stargazers_count": 1015
-  },
-  {
     "description": "Lint your ERB or HTML files",
     "fork": false,
     "forks_count": 135,
@@ -268,16 +238,6 @@
     "language": "Ruby",
     "name": "erb_lint",
     "stargazers_count": 742
-  },
-  {
-    "description": "(DEPRECATED) Better HTML for Rails",
-    "fork": false,
-    "forks_count": 27,
-    "homepage": "",
-    "html_url": "https://github.com/Shopify/better-html",
-    "language": "Ruby",
-    "name": "better-html",
-    "stargazers_count": 448
   },
   {
     "description": "BuyButton.js is a highly customizable UI library for adding ecommerce functionality to any website.",
@@ -338,16 +298,6 @@
     "language": "Ruby",
     "name": "cli-kit",
     "stargazers_count": 160
-  },
-  {
-    "description": "Lightweight Promises pattern implementation written on Kotlin",
-    "fork": false,
-    "forks_count": 12,
-    "homepage": null,
-    "html_url": "https://github.com/Shopify/promise-kotlin",
-    "language": "Kotlin",
-    "name": "promise-kotlin",
-    "stargazers_count": 87
   },
   {
     "description": "⚒Eliminate deprecations from your codebase ⚒",
@@ -600,16 +550,6 @@
     "stargazers_count": 1926
   },
   {
-    "description": "The easiest way to do motion tracking! ",
-    "fork": false,
-    "forks_count": 29,
-    "homepage": null,
-    "html_url": "https://github.com/Shopify/tracky",
-    "language": "Swift",
-    "name": "tracky",
-    "stargazers_count": 395
-  },
-  {
     "description": "A Ruby LSP add-on for Rails",
     "fork": false,
     "forks_count": 39,
@@ -668,16 +608,6 @@
     "language": "Ruby",
     "name": "product-taxonomy",
     "stargazers_count": 293
-  },
-  {
-    "description": "Active Merchant is a simple payment abstraction library extracted from Shopify. The aim of the project is to feel natural to Ruby users and to abstract as many parts as possible away from the user to offer a consistent interface across all supported gateways.",
-    "fork": true,
-    "forks_count": 2,
-    "homepage": "http://activemerchant.org",
-    "html_url": "https://github.com/Shopify/active_merchant",
-    "language": null,
-    "name": "active_merchant",
-    "stargazers_count": 6
   },
   {
     "description": "Easily install and test mobile applications with a single click.",
